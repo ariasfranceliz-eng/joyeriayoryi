@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Joyería Yoryi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+<header id="inicio">
+
+  
+  <div class="logo-container">
+    <img src="5.png" alt="Logo Joyería Yoryi" class="logo">
+  </div>
+
+  <h1>Joyería Yoryi</h1>
+  <p> Elegancia que cuenta tu historia</p>
+  <a href="https://wa.me/18295400991" class="btn-whatsapp">WhatsApp</a>
+
+
+  <nav>
+    <ul class="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre">Sobre nosotros</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#promo">Promociones</a></li>
+      <li><a href="#horario">Horario</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<main>
+
+
+<section>
+  <h2 id="bienvenida" onmouseover="cambiar()">¿Quiénes somos?</h2>
+  <p>
+    Joyería Yoryi es un negocio familiar dedicado a la venta, reparación y creación de piezas 
+    de joyería en oro, plata y acero. Combinamos elegancia, arte y precisión en cada detalle.
+  </p>
+
+ 
+</section>
+
+
+<section id="galeria">
+  <h3>Galería</h3>
+  <img src="1.jpeg" alt="Foto del local">
+  <img src="2.jpeg" alt="Joyas exhibidas">
+  <img src="3.jpeg" alt="Trabajo realizado">
+  <img src="4.jpeg" alt="Foto adicional">
+</section>
+
+<section id="sobre">
+  <h2>Sobre Nosotros</h2>
+
+  <article>
+    <h3>Historia</h3>
+    <p>
+      Joyería Yoryi nació como un pequeño taller artesanal enfocado en la reparación de joyas. 
+      Gracias a la excelencia y el apoyo de la comunidad, evolucionó a un negocio reconocido por 
+      su calidad y confianza.
+    </p>
+  </article>
+
+  <article>
+    <h3>Dueño</h3>
+    <p>
+      El negocio es dirigido por <strong>Yoryi</strong>, un artesano experto en joyería fina, 
+      especializado en ajustes, diseños personalizados y restauración profesional.
+    </p>
+  </article>
+
+  <article>
+    <h3>Misión</h3>
+    <p>Ofrecer joyería moderna, elegante y de alta calidad con un servicio confiable.</p>
+
+    <h3>Visión</h3>
+    <p>Ser la joyería líder de la comunidad, reconocida por innovación y excelencia artesanal.</p>
+  </article>
+</section>
+
+
+<section id="promo">
+  <h2>Promociones</h2>
+  <ul>
+    <li>10% de descuento en anillos personalizados.</li>
+    <li>2x1 en limpieza de prendas (temporada limitada).</li>
+    <li>Sellado y reparación básica desde RD$300.</li>
+    <li>Combo: Cadena + Dije desde RD$1,200.</li>
+  </ul>
+</section>
+
+
+<section id="horario">
+  <h2>Horario</h2>
+  <p>Lunes a Viernes: 9:00 AM – 7:00 PM</p>
+  <p>Sábados: 9:00 AM – 5:00 PM</p>
+  <p>Domingos: Cerrado</p>
+</section>
+
+<section id="catalogo">
+  <h2>Catálogo</h2>
+  <table>
+    <tr><th>Producto / Servicio</th><th>Precio</th></tr>
+    <tr><td>Anillos en acero</td><td>RD$500 - RD$1,500</td></tr>
+    <tr><td>Cadenas en plata</td><td>RD$1,200 - RD$3,000</td></tr>
+    <tr><td>Reparación de prendas</td><td>Desde RD$300</td></tr>
+    <tr><td>Diseños personalizados</td><td>Según modelo</td></tr>
+    <tr><td>Limpieza profesional</td><td>RD$150</td></tr>
+  </table>
+</section>
+
+
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <p>WhatsApp: <strong>829-540-0991</strong></p>
+  <p>Teléfono: <strong>829-540-0991</strong></p>
+  <p>Redes Sociales: @yoryiprendas</p>
+  <p>Dirección: Madre Vieja Norte, Barrio Nuevo, Calle 3, frente al comercial La Canchita.</p>
+
+  <h3>Google Maps</h3>
+  <iframe 
+    width="100%" 
+    height="300" 
+    style="border:0;" 
+    loading="lazy" 
+    allowfullscreen 
+    referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps?q=18.4237164,-70.105289&z=17&output=embed">
+  </iframe>
+
+ 
+  <h3>Envíanos un mensaje</h3>
+  <form>
+    <label>Nombre:</label>
+    <input type="text" placeholder="Tu nombre" required>
+
+    <label>Mensaje:</label>
+    <textarea placeholder="Escribe tu consulta" required></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+</main>
+
+<script>
+  function cambiar(){
+    document.getElementById("bienvenida").innerText = "Gracias por visitar Joyería Yoryi";
+  }
+
+  function cambiarColor(){
+    document.getElementById("titulo").style.color = "gold";
+  }
+</script>
+
+</body>
+</html>
